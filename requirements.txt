@@ -1,0 +1,7 @@
+crewai
+crewai_tools
+load_dotenv
+langchain_google_genai   #google gemini model 
+python-dotenv
+litellm
+google-generativeai
